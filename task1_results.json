@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "product": "Wireless Earbuds",
+    "text": "These earbuds are absolutely fantastic! Sound quality is crystal clear, battery lasts all day. Best purchase this year!",
+    "step1_positive_phrases": [
+      "absolutely fantastic",
+      "crystal clear",
+      "lasts all day",
+      "Best purchase this year"
+    ],
+    "step2_negative_phrases": [],
+    "step3_contradiction_check": "No contradictions.",
+    "step4_reasoning": "4 strong positive phrases and no negative phrases.",
+    "final_label": "positive"
+  },
+  {
+    "id": 2,
+    "product": "USB-C Hub",
+    "text": "It works as advertised. Nothing special, nothing broken. Got all the ports I needed. Delivery was on time.",
+    "step1_positive_phrases": [
+      "works as advertised",
+      "Got all the ports I needed",
+      "Delivery was on time"
+    ],
+    "step2_negative_phrases": [
+      "Nothing special",
+      "nothing broken (neutral)"
+    ],
+    "step3_contradiction_check": "The review states it works and has the needed ports, which are positive functional aspects, but also notes it's 'nothing special,' indicating a lack of enthusiasm. 'Nothing broken' is a factual statement rather than a positive attribute.",
+    "step4_reasoning": "The review has functional positives but lacks any strong positive sentiment, leaning towards a factual description with a slight hint of mediocrity.",
+    "final_label": "neutral"
+  },
+  {
+    "id": 3,
+    "product": "Laptop Stand",
+    "text": "Complete waste of money. The stand wobbles, coating peeled after two days, and it scratched my laptop. Returning immediately.",
+    "step1_positive_phrases": [],
+    "step2_negative_phrases": [
+      "Complete waste of money",
+      "stand wobbles",
+      "coating peeled after two days",
+      "scratched my laptop",
+      "Returning immediately"
+    ],
+    "step3_contradiction_check": "No contradictions.",
+    "step4_reasoning": "Zero positive phrases and multiple significant negative complaints, indicating a critical flaw and strong dissatisfaction.",
+    "final_label": "negative"
+  },
+  {
+    "id": 4,
+    "product": "Coffee Maker",
+    "text": "Makes great coffee and looks stylish. However, the carafe leaks at wrong angle. Frustrating for the price.",
+    "step1_positive_phrases": [
+      "Makes great coffee",
+      "looks stylish"
+    ],
+    "step2_negative_phrases": [
+      "carafe leaks at wrong angle",
+      "Frustrating for the price"
+    ],
+    "step3_contradiction_check": "The review starts with positive aspects but then highlights a significant functional flaw and expresses frustration related to the price.",
+    "step4_reasoning": "While there are positive comments about the coffee quality and appearance, the leaking carafe is a critical functional flaw that leads to frustration, especially considering the price. The negative aspects outweigh the positive ones.",
+    "final_label": "negative"
+  },
+  {
+    "id": 5,
+    "product": "Running Shoes",
+    "text": "Very comfortable for long runs. Arrived quickly. My only complaint is the color looks different from pictures online.",
+    "step1_positive_phrases": [
+      "Very comfortable for long runs",
+      "Arrived quickly"
+    ],
+    "step2_negative_phrases": [
+      "color looks different from pictures online"
+    ],
+    "step3_contradiction_check": "The comfort and speed of delivery are positive, but the color discrepancy is a negative point.",
+    "step4_reasoning": "Two strong positive points outweigh the single negative point about the color.",
+    "final_label": "positive"
+  },
+  {
+    "id": 6,
+    "product": "Mechanical Keyboard",
+    "text": "Worst keyboard ever. Keys double-registered after one week. Customer support ignored my emails. Total garbage.",
+    "step1_positive_phrases": [],
+    "step2_negative_phrases": [
+      "Worst keyboard ever",
+      "Keys double-registered after one week",
+      "Customer support ignored my emails",
+      "Total garbage"
+    ],
+    "step3_contradiction_check": "No contradictions.",
+    "step4_reasoning": "Zero positive phrases and multiple strong negative phrases indicate a completely negative experience.",
+    "final_label": "negative"
+  },
+  {
+    "id": 7,
+    "product": "Desk Lamp",
+    "text": "Average lamp. Does what a lamp is supposed to do. Not amazing, not terrible. The price is fair.",
+    "step1_positive_phrases": [
+      "Does what a lamp is supposed to do",
+      "price is fair"
+    ],
+    "step2_negative_phrases": [
+      "Average lamp",
+      "Not amazing",
+      "not terrible (tepid)"
+    ],
+    "step3_contradiction_check": "The review states it's average and not amazing, but also that it does its job and the price is fair. This indicates a balanced, unenthusiastic sentiment.",
+    "step4_reasoning": "The positive phrases are functional and factual, while the negative phrases indicate a lack of excitement or standout quality. The sentiment is balanced.",
+    "final_label": "neutral"
+  },
+  {
+    "id": 8,
+    "product": "Protein Powder",
+    "text": "Incredible taste and mixes perfectly! Tried 10 brands and this is by far the best. My gym performance has noticeably improved.",
+    "step1_positive_phrases": [
+      "Incredible taste",
+      "mixes perfectly",
+      "by far the best",
+      "gym performance has noticeably improved"
+    ],
+    "step2_negative_phrases": [],
+    "step3_contradiction_check": "No contradictions.",
+    "step4_reasoning": "4 strong positive phrases and no negative phrases.",
+    "final_label": "positive"
+  }
+]
