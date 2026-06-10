@@ -123,15 +123,6 @@ Installed automatically in the first cell via:
 
 ---
 
-## ⚠️ Important Note — Model Name
-
-Use the **stable** model name:
-```python
-MODEL_NAME = "gemini-2.5-flash-lite"   # ✅ correct
-# NOT "gemini-2.5-flash-lite-preview-06-17"  ← 404 error
-```
-
----
 
 ## 💡 Key Concepts
 
@@ -161,5 +152,4 @@ The LLM typically recommends a mid-depth config (e.g., `max_depth=10`, `n_estima
 
 ## 🏫 Context
 
-Built as part of the **Innomatics Technology Hub** GenAI Daily Task program.
 Demonstrates practical prompt engineering techniques (CoT, ToT, few-shot) applied to real ML workflows.
